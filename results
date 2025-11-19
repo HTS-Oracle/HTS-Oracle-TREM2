@@ -1,0 +1,501 @@
+Generated RDKit features with shape: (460, 2230)
+Loading ChemBERTa tokenizer...
+Using device: cpu
+
+=== Starting Cross-Validation Training ===
+
+----- Feature Selection Method: lasso -----
+
+=== Fold 1 ===
+Applying feature selection: lasso
+Feature selection complete. Selected 124 features.
+Selected features shape: (368, 124)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4174.07it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7488.52it/s]
+Fold 1, Epoch 1, Train Loss: 1.1117                                                                                                                                                                                                                                               
+Fold 1, Epoch 1, Validation AUC: 0.8354, AP: 0.3866
+Fold 1, Epoch 2, Train Loss: 0.8942                                                                                                                                                                                                                                               
+Fold 1, Epoch 2, Validation AUC: 0.8302, AP: 0.5257
+Fold 1, Epoch 3, Train Loss: 0.7542                                                                                                                                                                                                                                               
+Fold 1, Epoch 3, Validation AUC: 0.8313, AP: 0.5700
+Fold 1, Epoch 4, Train Loss: 0.6711                                                                                                                                                                                                                                               
+Fold 1, Epoch 4, Validation AUC: 0.8281, AP: 0.5963
+Fold 1, Epoch 5, Train Loss: 0.6069                                                                                                                                                                                                                                               
+Fold 1, Epoch 5, Validation AUC: 0.8510, AP: 0.6251
+Fold 1, Epoch 6, Train Loss: 0.5373                                                                                                                                                                                                                                               
+Fold 1, Epoch 6, Validation AUC: 0.8438, AP: 0.6107
+Fold 1, Epoch 7, Train Loss: 0.5380                                                                                                                                                                                                                                               
+Fold 1, Epoch 7, Validation AUC: 0.8448, AP: 0.6152
+Fold 1, Epoch 8, Train Loss: 0.4582                                                                                                                                                                                                                                               
+Fold 1, Epoch 8, Validation AUC: 0.8396, AP: 0.6388
+Fold 1, Epoch 9, Train Loss: 0.4494                                                                                                                                                                                                                                               
+Fold 1, Epoch 9, Validation AUC: 0.8365, AP: 0.6046
+Fold 1, Epoch 10, Train Loss: 0.3938                                                                                                                                                                                                                                              
+Fold 1, Epoch 10, Validation AUC: 0.8500, AP: 0.6321
+Early stopping at epoch 10 for fold 1
+Best validation AUC: 0.8510 at epoch 5
+
+=== Fold 2 ===
+Applying feature selection: lasso
+Feature selection complete. Selected 91 features.
+Selected features shape: (368, 91)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4543.65it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7227.77it/s]
+Fold 2, Epoch 1, Train Loss: 1.2566                                                                                                                                                                                                                                               
+Fold 2, Epoch 1, Validation AUC: 0.5458, AP: 0.2463
+Fold 2, Epoch 2, Train Loss: 1.0196                                                                                                                                                                                                                                               
+Fold 2, Epoch 2, Validation AUC: 0.5604, AP: 0.2500
+Fold 2, Epoch 3, Train Loss: 0.8474                                                                                                                                                                                                                                               
+Fold 2, Epoch 3, Validation AUC: 0.6354, AP: 0.3034
+Fold 2, Epoch 4, Train Loss: 0.6876                                                                                                                                                                                                                                               
+Fold 2, Epoch 4, Validation AUC: 0.6615, AP: 0.2334
+Fold 2, Epoch 5, Train Loss: 0.6020                                                                                                                                                                                                                                               
+Fold 2, Epoch 5, Validation AUC: 0.6667, AP: 0.3337
+Fold 2, Epoch 6, Train Loss: 0.4991                                                                                                                                                                                                                                               
+Fold 2, Epoch 6, Validation AUC: 0.6750, AP: 0.3214
+Fold 2, Epoch 7, Train Loss: 0.4708                                                                                                                                                                                                                                               
+Fold 2, Epoch 7, Validation AUC: 0.7417, AP: 0.4009
+Fold 2, Epoch 8, Train Loss: 0.4301                                                                                                                                                                                                                                               
+Fold 2, Epoch 8, Validation AUC: 0.7010, AP: 0.3741
+Fold 2, Epoch 9, Train Loss: 0.3636                                                                                                                                                                                                                                               
+Fold 2, Epoch 9, Validation AUC: 0.6990, AP: 0.3823
+Fold 2, Epoch 10, Train Loss: 0.3594                                                                                                                                                                                                                                              
+Fold 2, Epoch 10, Validation AUC: 0.7042, AP: 0.3402
+Best validation AUC: 0.7417 at epoch 7
+
+=== Fold 3 ===
+Applying feature selection: lasso
+Feature selection complete. Selected 95 features.
+Selected features shape: (368, 95)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4370.37it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7558.19it/s]
+Fold 3, Epoch 1, Train Loss: 1.1638                                                                                                                                                                                                                                               
+Warning: Only one class present in predictions or true values. Using fallback value.
+Warning: Only one class present in predictions or true values. Using fallback value.
+Fold 3, Epoch 1, Validation AUC: 0.0000, AP: 0.0000
+Fold 3, Epoch 2, Train Loss: 0.9223                                                                                                                                                                                                                                               
+Fold 3, Epoch 2, Validation AUC: 0.7020, AP: 0.4732
+Fold 3, Epoch 3, Train Loss: 0.8064                                                                                                                                                                                                                                               
+Fold 3, Epoch 3, Validation AUC: 0.6767, AP: 0.4716
+Fold 3, Epoch 4, Train Loss: 0.7006                                                                                                                                                                                                                                               
+Fold 3, Epoch 4, Validation AUC: 0.7205, AP: 0.5259
+Fold 3, Epoch 5, Train Loss: 0.6177                                                                                                                                                                                                                                               
+Fold 3, Epoch 5, Validation AUC: 0.7605, AP: 0.5610
+Fold 3, Epoch 6, Train Loss: 0.5261                                                                                                                                                                                                                                               
+Fold 3, Epoch 6, Validation AUC: 0.7147, AP: 0.5421
+Fold 3, Epoch 7, Train Loss: 0.4773                                                                                                                                                                                                                                               
+Fold 3, Epoch 7, Validation AUC: 0.7313, AP: 0.5774
+Fold 3, Epoch 8, Train Loss: 0.4616                                                                                                                                                                                                                                               
+Fold 3, Epoch 8, Validation AUC: 0.7108, AP: 0.5564
+Fold 3, Epoch 9, Train Loss: 0.4180                                                                                                                                                                                                                                               
+Fold 3, Epoch 9, Validation AUC: 0.7332, AP: 0.5543
+Fold 3, Epoch 10, Train Loss: 0.3829                                                                                                                                                                                                                                              
+Fold 3, Epoch 10, Validation AUC: 0.7167, AP: 0.5615
+Early stopping at epoch 10 for fold 3
+Best validation AUC: 0.7605 at epoch 5
+
+=== Fold 4 ===
+Applying feature selection: lasso
+Feature selection complete. Selected 123 features.
+Selected features shape: (368, 123)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4562.64it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7207.11it/s]
+Fold 4, Epoch 1, Train Loss: 1.1860                                                                                                                                                                                                                                               
+Fold 4, Epoch 1, Validation AUC: 0.7546, AP: 0.3135
+Fold 4, Epoch 2, Train Loss: 1.0012                                                                                                                                                                                                                                               
+Fold 4, Epoch 2, Validation AUC: 0.7809, AP: 0.3730
+Fold 4, Epoch 3, Train Loss: 0.8272                                                                                                                                                                                                                                               
+Fold 4, Epoch 3, Validation AUC: 0.8053, AP: 0.4892
+Fold 4, Epoch 4, Train Loss: 0.7197                                                                                                                                                                                                                                               
+Fold 4, Epoch 4, Validation AUC: 0.8384, AP: 0.6192
+Fold 4, Epoch 5, Train Loss: 0.6448                                                                                                                                                                                                                                               
+Fold 4, Epoch 5, Validation AUC: 0.8247, AP: 0.6130
+Fold 4, Epoch 6, Train Loss: 0.5575                                                                                                                                                                                                                                               
+Fold 4, Epoch 6, Validation AUC: 0.8685, AP: 0.6777
+Fold 4, Epoch 7, Train Loss: 0.5075                                                                                                                                                                                                                                               
+Fold 4, Epoch 7, Validation AUC: 0.8676, AP: 0.6999
+Fold 4, Epoch 8, Train Loss: 0.4729                                                                                                                                                                                                                                               
+Fold 4, Epoch 8, Validation AUC: 0.8578, AP: 0.4753
+Fold 4, Epoch 9, Train Loss: 0.4642                                                                                                                                                                                                                                               
+Fold 4, Epoch 9, Validation AUC: 0.8228, AP: 0.6063
+Fold 4, Epoch 10, Train Loss: 0.4306                                                                                                                                                                                                                                              
+Fold 4, Epoch 10, Validation AUC: 0.8715, AP: 0.6870
+Best validation AUC: 0.8715 at epoch 10
+
+=== Fold 5 ===
+Applying feature selection: lasso
+Feature selection complete. Selected 118 features.
+Selected features shape: (368, 118)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4349.43it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7397.50it/s]
+Fold 5, Epoch 1, Train Loss: 1.2766                                                                                                                                                                                                                                               
+Warning: Only one class present in predictions or true values. Using fallback value.
+Warning: Only one class present in predictions or true values. Using fallback value.
+Fold 5, Epoch 1, Validation AUC: 0.0000, AP: 0.0000
+Fold 5, Epoch 2, Train Loss: 1.0267                                                                                                                                                                                                                                               
+Fold 5, Epoch 2, Validation AUC: 0.8539, AP: 0.5380
+Fold 5, Epoch 3, Train Loss: 0.8370                                                                                                                                                                                                                                               
+Fold 5, Epoch 3, Validation AUC: 0.8812, AP: 0.6737
+Fold 5, Epoch 4, Train Loss: 0.7207                                                                                                                                                                                                                                               
+Fold 5, Epoch 4, Validation AUC: 0.8958, AP: 0.7017
+Fold 5, Epoch 5, Train Loss: 0.6361                                                                                                                                                                                                                                               
+Fold 5, Epoch 5, Validation AUC: 0.9163, AP: 0.7671
+Fold 5, Epoch 6, Train Loss: 0.5416                                                                                                                                                                                                                                               
+Fold 5, Epoch 6, Validation AUC: 0.9172, AP: 0.7630
+Fold 5, Epoch 7, Train Loss: 0.4797                                                                                                                                                                                                                                               
+Fold 5, Epoch 7, Validation AUC: 0.9124, AP: 0.7496
+Fold 5, Epoch 8, Train Loss: 0.4743                                                                                                                                                                                                                                               
+Fold 5, Epoch 8, Validation AUC: 0.9114, AP: 0.7336
+Fold 5, Epoch 9, Train Loss: 0.4054                                                                                                                                                                                                                                               
+Fold 5, Epoch 9, Validation AUC: 0.9114, AP: 0.7143
+Fold 5, Epoch 10, Train Loss: 0.3578                                                                                                                                                                                                                                              
+Fold 5, Epoch 10, Validation AUC: 0.9221, AP: 0.7280
+Best validation AUC: 0.9221 at epoch 10
+
+----- Feature Selection Method: pca -----
+
+=== Fold 1 ===
+Applying feature selection: pca
+PCA with 200 components explains 80.38% of variance
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4395.57it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7475.03it/s]
+Fold 1, Epoch 1, Train Loss: 1.1911                                                                                                                                                                                                                                               
+Fold 1, Epoch 1, Validation AUC: 0.6885, AP: 0.2468
+Fold 1, Epoch 2, Train Loss: 1.1516                                                                                                                                                                                                                                               
+Fold 1, Epoch 2, Validation AUC: 0.7865, AP: 0.3988
+Fold 1, Epoch 3, Train Loss: 1.1021                                                                                                                                                                                                                                               
+Fold 1, Epoch 3, Validation AUC: 0.8198, AP: 0.4765
+Fold 1, Epoch 4, Train Loss: 1.0077                                                                                                                                                                                                                                               
+Fold 1, Epoch 4, Validation AUC: 0.8167, AP: 0.6251
+Fold 1, Epoch 5, Train Loss: 0.9391                                                                                                                                                                                                                                               
+Fold 1, Epoch 5, Validation AUC: 0.8906, AP: 0.7310
+Fold 1, Epoch 6, Train Loss: 0.8559                                                                                                                                                                                                                                               
+Fold 1, Epoch 6, Validation AUC: 0.8750, AP: 0.7261
+Fold 1, Epoch 7, Train Loss: 0.7831                                                                                                                                                                                                                                               
+Fold 1, Epoch 7, Validation AUC: 0.8583, AP: 0.6726
+Fold 1, Epoch 8, Train Loss: 0.6470                                                                                                                                                                                                                                               
+Fold 1, Epoch 8, Validation AUC: 0.8365, AP: 0.6739
+Fold 1, Epoch 9, Train Loss: 0.5994                                                                                                                                                                                                                                               
+Fold 1, Epoch 9, Validation AUC: 0.8708, AP: 0.7140
+Fold 1, Epoch 10, Train Loss: 0.4786                                                                                                                                                                                                                                              
+Fold 1, Epoch 10, Validation AUC: 0.8156, AP: 0.7177
+Early stopping at epoch 10 for fold 1
+Best validation AUC: 0.8906 at epoch 5
+
+=== Fold 2 ===
+Applying feature selection: pca
+PCA with 200 components explains 81.41% of variance
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4406.42it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7360.67it/s]
+Fold 2, Epoch 1, Train Loss: 1.1685                                                                                                                                                                                                                                               
+Fold 2, Epoch 1, Validation AUC: 0.4885, AP: 0.2086
+Fold 2, Epoch 2, Train Loss: 1.1491                                                                                                                                                                                                                                               
+Fold 2, Epoch 2, Validation AUC: 0.6156, AP: 0.4107
+Fold 2, Epoch 3, Train Loss: 1.0060                                                                                                                                                                                                                                               
+Fold 2, Epoch 3, Validation AUC: 0.6667, AP: 0.4283
+Fold 2, Epoch 4, Train Loss: 0.8681                                                                                                                                                                                                                                               
+Fold 2, Epoch 4, Validation AUC: 0.6740, AP: 0.4389
+Fold 2, Epoch 5, Train Loss: 0.7554                                                                                                                                                                                                                                               
+Fold 2, Epoch 5, Validation AUC: 0.7635, AP: 0.4593
+Fold 2, Epoch 6, Train Loss: 0.6220                                                                                                                                                                                                                                               
+Fold 2, Epoch 6, Validation AUC: 0.7177, AP: 0.4805
+Fold 2, Epoch 7, Train Loss: 0.5115                                                                                                                                                                                                                                               
+Fold 2, Epoch 7, Validation AUC: 0.7448, AP: 0.4997
+Fold 2, Epoch 8, Train Loss: 0.4850                                                                                                                                                                                                                                               
+Fold 2, Epoch 8, Validation AUC: 0.7490, AP: 0.4519
+Fold 2, Epoch 9, Train Loss: 0.3862                                                                                                                                                                                                                                               
+Fold 2, Epoch 9, Validation AUC: 0.7302, AP: 0.4440
+Fold 2, Epoch 10, Train Loss: 0.3339                                                                                                                                                                                                                                              
+Fold 2, Epoch 10, Validation AUC: 0.7333, AP: 0.4665
+Early stopping at epoch 10 for fold 2
+Best validation AUC: 0.7635 at epoch 5
+
+=== Fold 3 ===
+Applying feature selection: pca
+PCA with 200 components explains 81.04% of variance
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4383.36it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7149.43it/s]
+Fold 3, Epoch 1, Train Loss: 1.2330                                                                                                                                                                                                                                               
+Fold 3, Epoch 1, Validation AUC: 0.4596, AP: 0.1303
+Fold 3, Epoch 2, Train Loss: 1.1254                                                                                                                                                                                                                                               
+Fold 3, Epoch 2, Validation AUC: 0.7322, AP: 0.5454
+Fold 3, Epoch 3, Train Loss: 0.9777                                                                                                                                                                                                                                               
+Fold 3, Epoch 3, Validation AUC: 0.8062, AP: 0.6447
+Fold 3, Epoch 4, Train Loss: 0.8751                                                                                                                                                                                                                                               
+Fold 3, Epoch 4, Validation AUC: 0.7819, AP: 0.6433
+Fold 3, Epoch 5, Train Loss: 0.7437                                                                                                                                                                                                                                               
+Fold 3, Epoch 5, Validation AUC: 0.8199, AP: 0.6247
+Fold 3, Epoch 6, Train Loss: 0.6524                                                                                                                                                                                                                                               
+Fold 3, Epoch 6, Validation AUC: 0.8218, AP: 0.6898
+Fold 3, Epoch 7, Train Loss: 0.5251                                                                                                                                                                                                                                               
+Fold 3, Epoch 7, Validation AUC: 0.7838, AP: 0.6603
+Fold 3, Epoch 8, Train Loss: 0.4201                                                                                                                                                                                                                                               
+Fold 3, Epoch 8, Validation AUC: 0.8238, AP: 0.6726
+Fold 3, Epoch 9, Train Loss: 0.3554                                                                                                                                                                                                                                               
+Fold 3, Epoch 9, Validation AUC: 0.7945, AP: 0.6179
+Fold 3, Epoch 10, Train Loss: 0.3843                                                                                                                                                                                                                                              
+Fold 3, Epoch 10, Validation AUC: 0.8364, AP: 0.7361
+Best validation AUC: 0.8364 at epoch 10
+
+=== Fold 4 ===
+Applying feature selection: pca
+PCA with 200 components explains 81.52% of variance
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4388.61it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7448.91it/s]
+Fold 4, Epoch 1, Train Loss: 1.2340                                                                                                                                                                                                                                               
+Warning: Only one class present in predictions or true values. Using fallback value.
+Warning: Only one class present in predictions or true values. Using fallback value.
+Fold 4, Epoch 1, Validation AUC: 0.0000, AP: 0.0000
+Fold 4, Epoch 2, Train Loss: 1.1346                                                                                                                                                                                                                                               
+Fold 4, Epoch 2, Validation AUC: 0.7907, AP: 0.5596
+Fold 4, Epoch 3, Train Loss: 1.1212                                                                                                                                                                                                                                               
+Fold 4, Epoch 3, Validation AUC: 0.7254, AP: 0.5316
+Fold 4, Epoch 4, Train Loss: 1.0616                                                                                                                                                                                                                                               
+Fold 4, Epoch 4, Validation AUC: 0.7760, AP: 0.6077
+Fold 4, Epoch 5, Train Loss: 1.0024                                                                                                                                                                                                                                               
+Fold 4, Epoch 5, Validation AUC: 0.8374, AP: 0.6583
+Fold 4, Epoch 6, Train Loss: 0.9125                                                                                                                                                                                                                                               
+Fold 4, Epoch 6, Validation AUC: 0.7829, AP: 0.6084
+Fold 4, Epoch 7, Train Loss: 0.8291                                                                                                                                                                                                                                               
+Fold 4, Epoch 7, Validation AUC: 0.7478, AP: 0.5722
+Fold 4, Epoch 8, Train Loss: 0.6886                                                                                                                                                                                                                                               
+Fold 4, Epoch 8, Validation AUC: 0.8053, AP: 0.6431
+Fold 4, Epoch 9, Train Loss: 0.5547                                                                                                                                                                                                                                               
+Fold 4, Epoch 9, Validation AUC: 0.8880, AP: 0.7109
+Fold 4, Epoch 10, Train Loss: 0.4916                                                                                                                                                                                                                                              
+Fold 4, Epoch 10, Validation AUC: 0.8315, AP: 0.6105
+Best validation AUC: 0.8880 at epoch 9
+
+=== Fold 5 ===
+Applying feature selection: pca
+PCA with 200 components explains 80.64% of variance
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 4411.31it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7233.86it/s]
+Fold 5, Epoch 1, Train Loss: 1.1904                                                                                                                                                                                                                                               
+Fold 5, Epoch 1, Validation AUC: 0.6280, AP: 0.4299
+Fold 5, Epoch 2, Train Loss: 1.1276                                                                                                                                                                                                                                               
+Fold 5, Epoch 2, Validation AUC: 0.7507, AP: 0.6429
+Fold 5, Epoch 3, Train Loss: 1.0952                                                                                                                                                                                                                                               
+Fold 5, Epoch 3, Validation AUC: 0.8432, AP: 0.6943
+Fold 5, Epoch 4, Train Loss: 0.9635                                                                                                                                                                                                                                               
+Fold 5, Epoch 4, Validation AUC: 0.8452, AP: 0.7102
+Fold 5, Epoch 5, Train Loss: 0.8756                                                                                                                                                                                                                                               
+Fold 5, Epoch 5, Validation AUC: 0.8822, AP: 0.7316
+Fold 5, Epoch 6, Train Loss: 0.7682                                                                                                                                                                                                                                               
+Fold 5, Epoch 6, Validation AUC: 0.8637, AP: 0.7211
+Fold 5, Epoch 7, Train Loss: 0.6241                                                                                                                                                                                                                                               
+Fold 5, Epoch 7, Validation AUC: 0.8004, AP: 0.6488
+Fold 5, Epoch 8, Train Loss: 0.5832                                                                                                                                                                                                                                               
+Fold 5, Epoch 8, Validation AUC: 0.7838, AP: 0.6848
+Fold 5, Epoch 9, Train Loss: 0.4353                                                                                                                                                                                                                                               
+Fold 5, Epoch 9, Validation AUC: 0.8228, AP: 0.6925
+Fold 5, Epoch 10, Train Loss: 0.4033                                                                                                                                                                                                                                              
+Fold 5, Epoch 10, Validation AUC: 0.8676, AP: 0.7060
+Early stopping at epoch 10 for fold 5
+Best validation AUC: 0.8822 at epoch 5
+
+----- Feature Selection Method: mutual_info -----
+
+=== Fold 1 ===
+Applying feature selection: mutual_info
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 7574.81it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7629.48it/s]
+Fold 1, Epoch 1, Train Loss: 1.2008                                                                                                                                                                                                                                               
+Fold 1, Epoch 1, Validation AUC: 0.6135, AP: 0.2548
+Fold 1, Epoch 2, Train Loss: 1.0637                                                                                                                                                                                                                                               
+Fold 1, Epoch 2, Validation AUC: 0.7323, AP: 0.5266
+Fold 1, Epoch 3, Train Loss: 0.9928                                                                                                                                                                                                                                               
+Fold 1, Epoch 3, Validation AUC: 0.7333, AP: 0.5126
+Fold 1, Epoch 4, Train Loss: 0.9761                                                                                                                                                                                                                                               
+Fold 1, Epoch 4, Validation AUC: 0.7979, AP: 0.5525
+Fold 1, Epoch 5, Train Loss: 0.8801                                                                                                                                                                                                                                               
+Fold 1, Epoch 5, Validation AUC: 0.8156, AP: 0.6234
+Fold 1, Epoch 6, Train Loss: 0.7553                                                                                                                                                                                                                                               
+Fold 1, Epoch 6, Validation AUC: 0.8031, AP: 0.6464
+Fold 1, Epoch 7, Train Loss: 0.6632                                                                                                                                                                                                                                               
+Fold 1, Epoch 7, Validation AUC: 0.8219, AP: 0.7275
+Fold 1, Epoch 8, Train Loss: 0.5513                                                                                                                                                                                                                                               
+Fold 1, Epoch 8, Validation AUC: 0.8344, AP: 0.6965
+Fold 1, Epoch 9, Train Loss: 0.4574                                                                                                                                                                                                                                               
+Fold 1, Epoch 9, Validation AUC: 0.7917, AP: 0.6632
+Fold 1, Epoch 10, Train Loss: 0.4372                                                                                                                                                                                                                                              
+Fold 1, Epoch 10, Validation AUC: 0.8313, AP: 0.6596
+Best validation AUC: 0.8344 at epoch 8
+
+=== Fold 2 ===
+Applying feature selection: mutual_info
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 7382.89it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7364.47it/s]
+Fold 2, Epoch 1, Train Loss: 1.1792                                                                                                                                                                                                                                               
+Fold 2, Epoch 1, Validation AUC: 0.5750, AP: 0.2716
+Fold 2, Epoch 2, Train Loss: 1.0733                                                                                                                                                                                                                                               
+Fold 2, Epoch 2, Validation AUC: 0.6750, AP: 0.3852
+Fold 2, Epoch 3, Train Loss: 1.0086                                                                                                                                                                                                                                               
+Fold 2, Epoch 3, Validation AUC: 0.6427, AP: 0.3403
+Fold 2, Epoch 4, Train Loss: 0.8485                                                                                                                                                                                                                                               
+Fold 2, Epoch 4, Validation AUC: 0.6729, AP: 0.4235
+Fold 2, Epoch 5, Train Loss: 0.7176                                                                                                                                                                                                                                               
+Fold 2, Epoch 5, Validation AUC: 0.7365, AP: 0.4192
+Fold 2, Epoch 6, Train Loss: 0.5819                                                                                                                                                                                                                                               
+Fold 2, Epoch 6, Validation AUC: 0.6719, AP: 0.3873
+Fold 2, Epoch 7, Train Loss: 0.5553                                                                                                                                                                                                                                               
+Fold 2, Epoch 7, Validation AUC: 0.6740, AP: 0.3847
+Fold 2, Epoch 8, Train Loss: 0.5152                                                                                                                                                                                                                                               
+Fold 2, Epoch 8, Validation AUC: 0.6750, AP: 0.3857
+Fold 2, Epoch 9, Train Loss: 0.4428                                                                                                                                                                                                                                               
+Fold 2, Epoch 9, Validation AUC: 0.6823, AP: 0.3968
+Fold 2, Epoch 10, Train Loss: 0.5074                                                                                                                                                                                                                                              
+Fold 2, Epoch 10, Validation AUC: 0.7354, AP: 0.4179
+Early stopping at epoch 10 for fold 2
+Best validation AUC: 0.7365 at epoch 5
+
+=== Fold 3 ===
+Applying feature selection: mutual_info
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 7402.79it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7533.40it/s]
+Fold 3, Epoch 1, Train Loss: 1.1746                                                                                                                                                                                                                                               
+Fold 3, Epoch 1, Validation AUC: 0.7254, AP: 0.4157
+Fold 3, Epoch 2, Train Loss: 1.0332                                                                                                                                                                                                                                               
+Fold 3, Epoch 2, Validation AUC: 0.7293, AP: 0.4950
+Fold 3, Epoch 3, Train Loss: 0.9808                                                                                                                                                                                                                                               
+Fold 3, Epoch 3, Validation AUC: 0.7322, AP: 0.5585
+Fold 3, Epoch 4, Train Loss: 0.9071                                                                                                                                                                                                                                               
+Fold 3, Epoch 4, Validation AUC: 0.7712, AP: 0.5927
+Fold 3, Epoch 5, Train Loss: 0.7427                                                                                                                                                                                                                                               
+Fold 3, Epoch 5, Validation AUC: 0.8082, AP: 0.5610
+Fold 3, Epoch 6, Train Loss: 0.6139                                                                                                                                                                                                                                               
+Fold 3, Epoch 6, Validation AUC: 0.8724, AP: 0.6538
+Fold 3, Epoch 7, Train Loss: 0.5238                                                                                                                                                                                                                                               
+Fold 3, Epoch 7, Validation AUC: 0.8442, AP: 0.6505
+Fold 3, Epoch 8, Train Loss: 0.4841                                                                                                                                                                                                                                               
+Fold 3, Epoch 8, Validation AUC: 0.8130, AP: 0.6268
+Fold 3, Epoch 9, Train Loss: 0.4904                                                                                                                                                                                                                                               
+Fold 3, Epoch 9, Validation AUC: 0.8354, AP: 0.6513
+Fold 3, Epoch 10, Train Loss: 0.4331                                                                                                                                                                                                                                              
+Fold 3, Epoch 10, Validation AUC: 0.8851, AP: 0.6470
+Best validation AUC: 0.8851 at epoch 10
+
+=== Fold 4 ===
+Applying feature selection: mutual_info
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 7549.06it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7586.87it/s]
+Fold 4, Epoch 1, Train Loss: 1.1857                                                                                                                                                                                                                                               
+Fold 4, Epoch 1, Validation AUC: 0.8208, AP: 0.6115
+Fold 4, Epoch 2, Train Loss: 1.0785                                                                                                                                                                                                                                               
+Fold 4, Epoch 2, Validation AUC: 0.7751, AP: 0.6832
+Fold 4, Epoch 3, Train Loss: 0.9722                                                                                                                                                                                                                                               
+Fold 4, Epoch 3, Validation AUC: 0.7926, AP: 0.7209
+Fold 4, Epoch 4, Train Loss: 0.9182                                                                                                                                                                                                                                               
+Fold 4, Epoch 4, Validation AUC: 0.7722, AP: 0.7293
+Fold 4, Epoch 5, Train Loss: 0.8452                                                                                                                                                                                                                                               
+Fold 4, Epoch 5, Validation AUC: 0.8481, AP: 0.7628
+Fold 4, Epoch 6, Train Loss: 0.7509                                                                                                                                                                                                                                               
+Fold 4, Epoch 6, Validation AUC: 0.8101, AP: 0.7207
+Fold 4, Epoch 7, Train Loss: 0.6987                                                                                                                                                                                                                                               
+Fold 4, Epoch 7, Validation AUC: 0.7926, AP: 0.6968
+Fold 4, Epoch 8, Train Loss: 0.6290                                                                                                                                                                                                                                               
+Fold 4, Epoch 8, Validation AUC: 0.8189, AP: 0.6890
+Fold 4, Epoch 9, Train Loss: 0.5511                                                                                                                                                                                                                                               
+Fold 4, Epoch 9, Validation AUC: 0.8325, AP: 0.6594
+Fold 4, Epoch 10, Train Loss: 0.5200                                                                                                                                                                                                                                              
+Fold 4, Epoch 10, Validation AUC: 0.7751, AP: 0.6747
+Early stopping at epoch 10 for fold 4
+Best validation AUC: 0.8481 at epoch 5
+
+=== Fold 5 ===
+Applying feature selection: mutual_info
+Feature selection complete. Selected 200 features.
+Selected features shape: (368, 200)
+Pre-encoding SMILES with tokenizer...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 368/368 [00:00<00:00, 7530.83it/s]
+Pre-encoding SMILES with tokenizer...
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 92/92 [00:00<00:00, 7619.53it/s]
+Fold 5, Epoch 1, Train Loss: 1.2773                                                                                                                                                                                                                                               
+Fold 5, Epoch 1, Validation AUC: 0.8384, AP: 0.6635
+Fold 5, Epoch 2, Train Loss: 1.1539                                                                                                                                                                                                                                               
+Fold 5, Epoch 2, Validation AUC: 0.8754, AP: 0.7024
+Fold 5, Epoch 3, Train Loss: 1.0593                                                                                                                                                                                                                                               
+Fold 5, Epoch 3, Validation AUC: 0.8734, AP: 0.7102
+Fold 5, Epoch 4, Train Loss: 1.0029                                                                                                                                                                                                                                               
+Fold 5, Epoch 4, Validation AUC: 0.8715, AP: 0.7299
+Fold 5, Epoch 5, Train Loss: 0.8911                                                                                                                                                                                                                                               
+Fold 5, Epoch 5, Validation AUC: 0.8539, AP: 0.7206
+Fold 5, Epoch 6, Train Loss: 0.7910                                                                                                                                                                                                                                               
+Fold 5, Epoch 6, Validation AUC: 0.8325, AP: 0.7046
+Fold 5, Epoch 7, Train Loss: 0.6923                                                                                                                                                                                                                                               
+Fold 5, Epoch 7, Validation AUC: 0.8296, AP: 0.7132
+Early stopping at epoch 7 for fold 5
+Best validation AUC: 0.8754 at epoch 2
+Training history plot saved to training_history.png
+
+=== Building Stacked Ensemble ===
+Generating predictions with 5 models for method: lasso
+Predictions for lasso: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 460/460 [10:50<00:00,  1.41s/it]
+Generating predictions with 5 models for method: pca
+Predictions for pca: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 460/460 [12:39<00:00,  1.65s/it]
+Generating predictions with 5 models for method: mutual_info
+Predictions for mutual_info: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 460/460 [20:05<00:00,  2.62s/it]
+✅ Saved 'enhanced_ensemble_model.pkl' with combined predictions from all methods and folds.
+
+=== Final Evaluation ===
+Overall Model Performance:
+AUC: 1.0000
+Average Precision (AP): 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+
+=== Feature Selection Method Comparison ===
+LASSO: AUC = 1.0000, AP = 1.0000
+PCA: AUC = 1.0000, AP = 1.0000
+MUTUAL_INFO: AUC = 1.0000, AP = 1.0000
+✅ Saved predictions to 'molecular_predictions.csv'
+Performance curves saved to performance_curves.png
+
+
